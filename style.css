@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.game {
+    height: 100vh;
+    background: linear-gradient(180deg, #2d0b45, #0f0f1a);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.feature {
+    width: 35vmin;
+    display: flex;
+    justify-content: space-between;
+}
+
+.start-btn,.set-btn {
+    height: 5vmin;
+    width: 15vmin;
+    border-radius: 1vmin;
+    background-color: violet;
+    color: white;
+    font-size: larger;
+}
+
+.start-btn:hover,.set-btn:hover {
+    filter: brightness(90%);
+    box-shadow: 0 0 2vmin palevioletred;
+}
+
+h2 {
+    font-size: 7vmin;
+}
+
+.container {
+    height: 50vmin;
+    width: 50vmin;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1vmin;
+}
+
+.box {
+    height: 15vmin;
+    width: 15vmin;
+    background-color: aqua;
+    font-size: 10vmin;
+}
+
+.box:hover{
+    filter: brightness(95%);
+    box-shadow:0 0 3vmin aquamarine;
+}
+
+h1 {
+    font-size: 7vmin;
+}
+
+.hide {
+    display: none;
+}
+
+.names {
+    height: 5vmin;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+.player {
+    height: 7vmin;
+    width: 30vmin;
+    border-radius: 1vmin;
+    background-color: paleturquoise;
+    color: black;
+    font-size: 5vmin;
+    text-align: center;
+    margin-bottom: 1vmin;
+}
+
+.player:hover {
+    filter: brightness(95%);
+    box-shadow: 0 0 1vmin white;
+}
+
+.left-heading {
+    height: 15vmin;
+    display: flex;
+    flex-direction: column;
+}
+.right-heading {
+    height: 15vmin;
+    display: flex;
+    flex-direction: column;
+}
+
+.p1-score {
+    height: 7vmin;
+    width: 30vmin;
+    font-size: 5vmin;
+    text-align: center;
+    color: paleturquoise;
+}
+
+.p2-score {
+    height: 7vmin;
+    width: 30vmin;
+    font-size: 5vmin;
+    text-align: center;
+    color: paleturquoise;
+}
